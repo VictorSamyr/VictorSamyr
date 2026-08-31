@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Victor Samyr 👋
 
-<!--
-**VictorSamyr/VictorSamyr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at the Federal University of Alagoas (UFAL),
+interested in software engineering, artificial intelligence, computer
+vision, and research.
 
-Here are some ideas to get you started:
+I have professional experience in software development and backend
+systems, working with technologies such as Java, TypeScript, JavaScript,
+PHP, databases, and REST APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently, I'm expanding my experience through academic and research-oriented
+projects involving algorithms, computer vision, scientific computing,
+and high-performance software.
+
+## 🔭 Currently
+
+- 🎓 Computer Science student at UFAL
+- 🚀 EDGE Academy scholarship student
+- 🧠 Exploring AI and Computer Vision
+- 🔬 Interested in research and scientific computing
+- 💻 Building software and experimental projects
+
+## 🛠️ Technologies
+
+Languages:
+Java • Python • Rust • TypeScript • JavaScript • PHP • SQL
+
+Areas:
+Backend Development • Computer Vision • AI • Algorithms • Databases
+
+Tools:
+Git • GitHub • Linux • Docker
+
+## 🏆 Highlights
+
+- Top 5% nationally — Brazilian Informatics Olympiad (OBI 2025)
+- Professional experience in software development
+- RFID UHF research/project experience
+- Computer Science at UFAL
